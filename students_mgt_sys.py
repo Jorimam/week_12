@@ -1,5 +1,5 @@
 students = {}
-
+#the start function used to initialize the program
 def start():
 	while True:
 		print("""
@@ -37,6 +37,7 @@ def start():
 			filter_by_age()
 		else: 
 			print("Invalid input")
+#Get student function to retrieve a students information
 def get_student():
 	student_id = int(input("Enter Id of student you wish to view\n"))
 	if student_id in students:
